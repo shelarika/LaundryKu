@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sapaan -->
+    <string name="home_welcome">Selamat datang di LaundryKu 👋</string>
+    <string name="home_welcome_sub">Cucian rapi, wangi, dan tepat waktu</string>
+    <string name="btn_new_order_home">➕ Buat Order Baru</string>
+
+    <!-- Barang yang diterima -->
+    <string name="home_items_title">Barang yang kami terima</string>
+    <string name="home_items_sub">Berbagai cucian rumah tangga bisa kami urus</string>
+
+    <!-- Layanan dan tarif -->
+    <string name="home_services_title">Layanan dan tarif</string>
+    <string name="service_kiloan">🧺 Kiloan</string>
+    <string name="service_kiloan_price">Rp 7.000 / kg</string>
+    <string name="service_satuan">👔 Satuan</string>
+    <string name="service_satuan_price">Rp 10.000 / pcs</string>
+    <string name="service_express">⚡ Express</string>
+    <string name="service_express_price">Rp 12.000 / kg</string>
+
+    <!-- Tentang toko -->
+    <string name="home_about_title">Tentang toko</string>
+    <string name="owner_initials">SR</string>
+    <string name="owner_name">Shela Rika</string>
+    <string name="owner_role">Pemilik LaundryKu</string>
+    <string name="shop_address_label">📍 Alamat</string>
+    <string name="shop_address">Jl. Melati No. 12, Kota Bunga</string>
+    <string name="shop_hours_label">🕗 Jam buka</string>
+    <string name="shop_hours">08.00 – 22.00</string>
+    <string name="shop_wa_label">💬 WhatsApp toko</string>
+    <string name="shop_wa_number">0895-0460-0738</string>
+    <string name="btn_chat_shop">Chat WhatsApp Toko</string>
+</resources>

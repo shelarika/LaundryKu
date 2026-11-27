@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "34793067141",
+    "project_id": "laundryku-4e4f7",
+    "storage_bucket": "laundryku-4e4f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34793067141:android:292b8e0523ed1fa0620fec",
+        "android_client_info": {
+          "package_name": "com.example.laundryku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZXdM8ukB1tO6IvLd2pfyMRbn0TuJrgOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

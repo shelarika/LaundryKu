@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+
+# Android Studio
+*.iml
+.idea/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kunci tanda tangan APK (JANGAN pernah diunggah)
+*.jks
+*.keystore
+keystore.properties
+
+# Hasil build (APK dibagikan lewat GitHub Releases, bukan di kode)
+*.apk
+*.aab
+
+# Lainnya
+.DS_Store

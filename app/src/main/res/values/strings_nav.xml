@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_orders">Order</string>
+    <string name="wa_message_shop">Halo LaundryKu, saya ingin bertanya tentang layanan laundry.</string>
+
+    <!-- Barang yang diterima: avatar emoji -->
+    <string-array name="barang_emoji">
+        <item>👕</item>
+        <item>🧥</item>
+        <item>🛌</item>
+        <item>🛏️</item>
+        <item>🧸</item>
+        <item>🪟</item>
+        <item>👟</item>
+        <item>🎒</item>
+    </string-array>
+
+    <!-- Nama barang (urutan sama dengan emoji di atas) -->
+    <string-array name="barang_names">
+        <item>Pakaian</item>
+        <item>Jaket</item>
+        <item>Selimut</item>
+        <item>Seprai</item>
+        <item>Boneka</item>
+        <item>Gorden</item>
+        <item>Sepatu</item>
+        <item>Tas</item>
+    </string-array>
+</resources>

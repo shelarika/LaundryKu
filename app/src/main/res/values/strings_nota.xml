@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nota_share_title">Bagikan nota</string>
+    <string name="nota_subject">Nota LaundryKu</string>
+    <string name="error_no_share_app">Tidak ada aplikasi untuk berbagi di perangkat ini</string>
+    <string name="nota_text">🧺 *LaundryKu*\nNOTA LAUNDRY\n──────────\nPelanggan: %1$s\nNo. HP: %2$s\nLayanan: %3$s\nJumlah: %4$s\nMasuk: %5$s\nEstimasi selesai: %6$s\nStatus: %7$s\n──────────\n*TOTAL: %8$s*\n──────────\nTerima kasih sudah mempercayakan cucian Anda 🙏</string>
+</resources>

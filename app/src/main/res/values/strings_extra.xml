@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lupa kata sandi -->
+    <string name="link_forgot_password">Lupa kata sandi?</string>
+    <string name="reset_dialog_title">Atur ulang kata sandi</string>
+    <string name="reset_dialog_message">Kami akan mengirim tautan untuk mengatur ulang kata sandi ke:\n%1$s</string>
+    <string name="btn_send">Kirim</string>
+    <string name="reset_sent">Jika email terdaftar, tautan atur ulang kata sandi sudah dikirim ke %1$s. Cek kotak masuk atau folder Spam.</string>
+
+    <!-- Geser untuk hapus -->
+    <string name="msg_deleted_named">Order %1$s dihapus</string>
+    <string name="undo">Urungkan</string>
+</resources>

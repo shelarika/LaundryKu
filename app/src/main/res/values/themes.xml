@@ -1,0 +1,133 @@
+<resources>
+    <style name="Theme.LaundryKu" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pink_primary</item>
+        <item name="colorOnPrimary">@color/on_pink</item>
+        <item name="colorPrimaryContainer">@color/pink_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_pink</item>
+
+        <item name="colorSecondary">@color/mint_primary</item>
+        <item name="colorOnSecondary">@color/on_mint</item>
+        <item name="colorSecondaryContainer">@color/mint_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_mint</item>
+
+        <!-- Semua permukaan (kartu, date picker) berwarna pink lembut -->
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceBright">@color/surface</item>
+        <item name="colorSurfaceDim">@color/background_solid</item>
+        <item name="colorSurfaceContainerLowest">@color/surface</item>
+        <item name="colorSurfaceContainerLow">@color/surface</item>
+        <item name="colorSurfaceContainer">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorSurfaceContainerHighest">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/mint_container</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOutline">@color/outline_soft</item>
+
+        <!-- Latar semua layar: gradasi pink ke mint -->
+        <item name="android:colorBackground">@color/background_solid</item>
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="materialButtonStyle">@style/Widget.LaundryKu.Button</item>
+        <item name="textInputOutlinedStyle">@style/Widget.LaundryKu.TextInput</item>
+        <item name="textInputOutlinedExposedDropdownMenuStyle">@style/Widget.LaundryKu.Dropdown</item>
+
+        <!-- Dialog konfirmasi (Keluar akun, Hapus order, dst.) -->
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.LaundryKu.Dialog</item>
+
+        <!-- Menu titik tiga -->
+        <item name="popupMenuBackground">@drawable/bg_popup_menu</item>
+        <item name="popupMenuStyle">@style/Widget.LaundryKu.PopupMenu</item>
+        <item name="actionOverflowMenuStyle">@style/Widget.LaundryKu.PopupMenu.Overflow</item>
+
+        <!-- Pesan kecil di bawah layar (Snackbar) -->
+        <item name="snackbarStyle">@style/Widget.LaundryKu.Snackbar</item>
+        <item name="snackbarTextViewStyle">@style/Widget.LaundryKu.Snackbar.Text</item>
+        <item name="snackbarButtonStyle">@style/Widget.LaundryKu.Snackbar.Button</item>
+    </style>
+
+    <style name="Widget.LaundryKu.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <!-- Kolom isian berwarna mint -->
+    <style name="Widget.LaundryKu.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/input_fill</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+    </style>
+
+    <style name="Widget.LaundryKu.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxBackgroundColor">@color/input_fill</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+    </style>
+
+    <!-- ===== Dialog pink cerah ===== -->
+    <style name="ThemeOverlay.LaundryKu.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/pink_bright</item>
+        <item name="colorSurfaceContainer">@color/pink_bright</item>
+        <item name="colorSurfaceContainerHigh">@color/pink_bright</item>
+        <item name="colorSurfaceContainerHighest">@color/pink_bright</item>
+        <item name="android:colorBackground">@color/pink_bright</item>
+
+        <!-- Judul dan isi pesan berwarna plum tua -->
+        <item name="colorOnSurface">@color/on_pink</item>
+        <item name="colorOnSurfaceVariant">@color/on_pink</item>
+        <item name="colorPrimary">@color/on_pink</item>
+
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.LaundryKu.Dialog</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.LaundryKu.Dialog.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.LaundryKu.Dialog.Negative</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.LaundryKu.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <!-- Tombol aksi (Keluar, Hapus, Kirim): mint -->
+    <style name="Widget.LaundryKu.Dialog.Positive" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/mint_primary</item>
+        <item name="android:textColor">@color/on_mint</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <!-- Tombol Batal: teks plum -->
+    <style name="Widget.LaundryKu.Dialog.Negative" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/on_pink</item>
+    </style>
+
+    <!-- ===== Menu titik tiga pink cerah ===== -->
+    <style name="Widget.LaundryKu.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_popup_menu</item>
+    </style>
+
+    <style name="Widget.LaundryKu.PopupMenu.Overflow" parent="Widget.Material3.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/bg_popup_menu</item>
+    </style>
+
+    <!-- ===== Snackbar pink cerah ===== -->
+    <style name="Widget.LaundryKu.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/pink_bright</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.LaundryKu.Snackbar</item>
+        <item name="android:elevation">8dp</item>
+    </style>
+
+    <style name="ShapeAppearance.LaundryKu.Snackbar" parent="ShapeAppearance.Material3.Corner.Medium" />
+
+    <style name="Widget.LaundryKu.Snackbar.Text" parent="Widget.Material3.Snackbar.TextView">
+        <item name="android:textColor">@color/on_pink</item>
+    </style>
+
+    <style name="Widget.LaundryKu.Snackbar.Button" parent="Widget.Material3.Button.TextButton.Snackbar">
+        <item name="android:textColor">@color/on_pink</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pink pastel -->
+    <color name="pink_primary">#F4A6C0</color>
+    <color name="pink_container">#FFC9DD</color>
+    <color name="on_pink">#4A1A2C</color>
+
+    <!-- Pink cerah (banner pengingat) -->
+    <color name="pink_bright">#FF8FB5</color>
+    <color name="banner_shadow">#D94A80</color>
+
+    <!-- Mint pastel -->
+    <color name="mint_primary">#A8E6CF</color>
+    <color name="mint_container">#BFEBD7</color>
+    <color name="on_mint">#0F3D2E</color>
+
+    <!-- Latar: gradasi dipasang dari tema, jadi "background" dibuat transparan -->
+    <color name="background">#00000000</color>
+    <color name="background_solid">#FCE4EE</color>
+
+    <!-- Kartu dan kolom isian (tidak ada yang putih) -->
+    <color name="surface">#FFEBF3</color>
+    <color name="input_fill">#DDF6EA</color>
+    <color name="text_primary">#3A2A30</color>
+    <color name="outline_soft">#E3A9C0</color>
+
+    <!-- Gradasi latar -->
+    <color name="gradient_start">#F9CFE0</color>
+    <color name="gradient_end">#C8EEDD</color>
+
+    <!-- Status order "Diambil" -->
+    <color name="status_diambil">#DCE9E3</color>
+</resources>

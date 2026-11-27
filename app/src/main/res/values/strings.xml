@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">LaundryKu</string>
+    <string name="app_tagline">Cucian rapi, hati senang ✨</string>
+
+    <!-- Login dan Registrasi -->
+    <string name="logo_emoji">🧺</string>
+    <string name="login_title">Masuk ke LaundryKu</string>
+    <string name="login_tagline">Catat order, ingatkan cucian selesai</string>
+    <string name="register_title">Buat Akun Baru</string>
+    <string name="register_tagline">Daftar dulu, lalu mulai catat order</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Kata sandi</string>
+    <string name="hint_confirm_password">Konfirmasi kata sandi</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="link_to_register">Belum punya akun? Daftar</string>
+    <string name="link_to_login">Sudah punya akun? Masuk</string>
+    <string name="welcome_user">Masuk sebagai %1$s</string>
+
+    <!-- Menu titik tiga -->
+    <string name="menu_account">Akun</string>
+    <string name="menu_logout">Keluar akun</string>
+
+    <!-- Validasi login dan registrasi -->
+    <string name="error_email_empty">Email tidak boleh kosong</string>
+    <string name="error_email_invalid">Format email tidak valid</string>
+    <string name="error_password_empty">Kata sandi tidak boleh kosong</string>
+    <string name="error_password_short">Kata sandi minimal 6 karakter</string>
+    <string name="error_password_mismatch">Konfirmasi kata sandi tidak sama</string>
+
+    <!-- Error dari Firebase -->
+    <string name="error_user_not_found">Akun tidak ditemukan</string>
+    <string name="error_wrong_credentials">Email atau kata sandi salah</string>
+    <string name="error_email_taken">Email sudah terdaftar</string>
+    <string name="error_weak_password">Kata sandi terlalu lemah (minimal 6 karakter)</string>
+    <string name="error_network">Tidak ada koneksi internet. Periksa jaringan Anda</string>
+    <string name="error_permission">Anda tidak punya izin untuk mengakses data ini</string>
+    <string name="error_order_not_found">Order tidak ditemukan</string>
+    <string name="error_unknown">Terjadi kesalahan. Coba lagi</string>
+
+    <!-- Pesan hasil aksi order -->
+    <string name="msg_order_saved">Order berhasil disimpan</string>
+    <string name="msg_order_deleted">Order berhasil dihapus</string>
+    <string name="msg_status_updated">Status order diperbarui</string>
+
+    <!-- Halaman utama -->
+    <string name="fab_new_order">Order Baru</string>
+    <string name="empty_no_orders">Belum ada order. Ketuk tombol Order Baru untuk mulai mencatat.</string>
+    <string name="empty_no_results">Tidak ada order yang cocok dengan pencarian atau filter.</string>
+    <string name="retry">Coba lagi</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="logout_confirm_title">Keluar dari akun?</string>
+    <string name="logout_confirm_message">Anda perlu masuk lagi untuk mengakses order.</string>
+
+    <!-- Kartu ringkasan -->
+    <string name="stat_diproses">Diproses</string>
+    <string name="stat_selesai">Selesai</string>
+    <string name="stat_omzet">Omzet bulan ini</string>
+
+    <!-- Banner pengingat di dalam aplikasi -->
+    <string name="banner_bell">🔔</string>
+    <string name="banner_due_title">Pengingat: %1$d cucian sudah waktunya selesai</string>
+    <string name="banner_due_hint">Cek dan tandai selesai ya ✨</string>
+    <string name="banner_due_more">%1$s dan %2$d lainnya</string>
+    <string name="banner_view">Lihat</string>
+    <string name="banner_show_all">Lihat semua</string>
+    <string name="banner_dismiss">Tutup</string>
+
+    <!-- Pencarian dan filter -->
+    <string name="hint_search">Cari nama atau nomor HP</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_diproses">Diproses</string>
+    <string name="filter_selesai">Selesai</string>
+    <string name="filter_diambil">Diambil</string>
+
+    <!-- Notifikasi pengingat -->
+    <string name="notif_channel_name">Pengingat cucian</string>
+    <string name="notif_channel_desc">Pengingat saat estimasi cucian selesai</string>
+    <string name="notif_title">Cucian siap diambil 🧺</string>
+    <string name="notif_text">Estimasi cucian %1$s sudah tiba. Cek statusnya di LaundryKu.</string>
+    <string name="notif_denied_message">Izin notifikasi ditolak, pengingat cucian tidak akan muncul.</string>
+    <string name="notif_open_settings">Pengaturan</string>
+
+    <!-- Item order -->
+    <string name="price_format">Rp %1$s</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_pcs">pcs</string>
+    <string name="order_service_weight">%1$s • %2$s %3$s</string>
+    <string name="order_dates">Masuk %1$s • Estimasi %2$s</string>
+    <string name="btn_edit">✏️ Ubah</string>
+
+    <!-- Halaman detail order -->
+    <string name="detail_title">Detail Order</string>
+    <string name="detail_layanan">Layanan</string>
+    <string name="detail_jumlah">Berat / jumlah</string>
+    <string name="detail_tanggal_masuk">Tanggal masuk</string>
+    <string name="detail_estimasi">Estimasi selesai</string>
+    <string name="detail_total">Total harga</string>
+    <string name="btn_mark_done">✅ Tandai Selesai</string>
+    <string name="btn_mark_picked">📦 Tandai Sudah Diambil</string>
+    <string name="detail_all_done">Cucian sudah diambil pelanggan 🎉</string>
+    <string name="btn_call">📞 Telepon</string>
+    <string name="btn_whatsapp">💬 WhatsApp</string>
+    <string name="btn_delete_short">🗑️ Hapus</string>
+    <string name="wa_message_process">Halo %1$s, cucian Anda sedang kami proses. Estimasi selesai %2$s. Terima kasih sudah memakai LaundryKu 🧺</string>
+    <string name="wa_message_done">Halo %1$s, cucian Anda sudah selesai dan siap diambil. Terima kasih sudah memakai LaundryKu 🧺</string>
+    <string name="wa_message_picked">Halo %1$s, terima kasih sudah mempercayakan cucian Anda kepada LaundryKu 🧺 Sampai jumpa lagi!</string>
+    <string name="error_no_call_app">Tidak ada aplikasi telepon di perangkat ini</string>
+    <string name="error_no_whatsapp">WhatsApp tidak bisa dibuka di perangkat ini</string>
+
+    <!-- Form order -->
+    <string name="form_title_new">Order Baru</string>
+    <string name="form_title_edit">Ubah Order</string>
+    <string name="nav_back">Kembali</string>
+    <string name="hint_nama">Nama pelanggan</string>
+    <string name="hint_no_hp">Nomor HP</string>
+    <string name="hint_layanan">Layanan</string>
+    <string name="hint_berat_kg">Berat (kg)</string>
+    <string name="hint_jumlah_pcs">Jumlah (pcs)</string>
+    <string name="hint_estimasi">Estimasi selesai</string>
+    <string name="hint_status">Status</string>
+    <string name="label_total">Total harga</string>
+    <string name="tarif_format">Tarif: Rp %1$s per %2$s</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_delete">Hapus Order</string>
+    <string name="btn_delete_confirm">Hapus</string>
+    <string name="delete_confirm_title">Hapus order ini?</string>
+    <string name="delete_confirm_message">Order yang dihapus tidak bisa dikembalikan.</string>
+    <string name="date_picker_title">Pilih estimasi selesai</string>
+
+    <!-- Validasi form order -->
+    <string name="error_nama_empty">Nama pelanggan tidak boleh kosong</string>
+    <string name="error_no_hp_empty">Nomor HP tidak boleh kosong</string>
+    <string name="error_no_hp_invalid">Nomor HP tidak valid (9–15 digit)</string>
+    <string name="error_berat_empty">Wajib diisi</string>
+    <string name="error_berat_invalid">Harus lebih dari 0</string>
+    <string name="error_jumlah_bulat">Jumlah harus bilangan bulat</string>
+</resources>
