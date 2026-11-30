@@ -1,12 +1,22 @@
 # 🧺 LaundryKu
 
 Aplikasi Android untuk **mencatat order laundry** dan **mengingatkan cucian yang sudah waktunya selesai**.
-Dibuat sebagai proyek UAS mata kuliah Mobile Programming (individu).
 
-- **Pembuat:** Shela Rika
-- **NIM:** 240170032
-- **Topik:** Pencatatan order dan pengingat cucian selesai
-- **Download APK:** (akan diisi setelah rilis)
+| | |
+|---|---|
+| **Nama** | Shela Rika |
+| **NIM** | 240170032 |
+| **Program studi** | Teknik Informatika, Universitas Malikussaleh |
+| **Mata kuliah** | Mobile Programming (UAS, proyek individu) |
+| **Topik** | Pencatatan order dan pengingat cucian selesai |
+| **Download APK** | [app-release.apk (v1.0)](https://github.com/shelarika/LaundryKu/releases/download/v1.0/app-release.apk) |
+| **Halaman rilis** | [GitHub Releases](https://github.com/shelarika/LaundryKu/releases) |
+
+## Cara memasang APK
+
+1. Buka link **Download APK** di atas lewat HP Android (versi 7.0 ke atas).
+2. Buka file yang terunduh. Jika diminta, izinkan pemasangan dari sumber ini ("Install unknown apps").
+3. Buka LaundryKu, buat akun lewat layar registrasi, lalu mulai mencatat order.
 
 ## Fitur
 
@@ -57,7 +67,7 @@ Aturan keamanan Firestore memastikan setiap pengguna hanya dapat membaca, mengub
 - `reminder` : penjadwalan pengingat dan notifikasi
 - `util` : fungsi bantu (jaringan, suara, pesan)
 
-## Cara menjalankan
+## Cara menjalankan dari kode
 
 1. Clone repository ini, lalu buka di Android Studio.
 2. Tunggu Gradle selesai melakukan sinkronisasi.
