@@ -5,6 +5,7 @@ build/
 # Android Studio
 *.iml
 .idea/
+.kotlin/
 local.properties
 captures/
 .externalNativeBuild/
@@ -18,6 +19,7 @@ keystore.properties
 # Hasil build (APK dibagikan lewat GitHub Releases, bukan di kode)
 *.apk
 *.aab
+app/release/
 
 # Lainnya
 .DS_Store
